@@ -20,15 +20,15 @@ app.post('/send', async (req, res) => {
 
   try {
     await transporter.sendMail({
-      from: '"Formulario Web" <correos.sistemaslit@gmail.com>',
-      to: 'wilbg99@gmail.com', // correo del tercero
-      subject: 'Nuevo mensaje de contacto',
+      from: '"Form Web" <correos.sistemaslit@gmail.com>',
+      to: 'Jccarpetflooring@gmail.com', // correo del tercero
+      subject: 'New message from contact form',
       html: `
-        <h3>Nuevo mensaje de contacto</h3>
-        <p><b>Nombre:</b> ${name}</p>
+        <h3>New message from contact form</h3>
+        <p><b>Name:</b> ${name}</p>
         <p><b>Email:</b> ${email}</p>
-        <p><b>Teléfono:</b> ${phone}</p>
-        <p><b>Mensaje:</b> ${message}</p>
+        <p><b>Phone:</b> ${phone}</p>
+        <p><b>Message:</b> ${message}</p>
       `
     });
     res.json({ ok: true, message: 'Correo enviado' });
